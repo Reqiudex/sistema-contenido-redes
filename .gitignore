@@ -1,0 +1,17 @@
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/
+.idea/
+*.swp
+*~
+
+# Dependencias y compilados (por si en el futuro se agregan)
+node_modules/
+dist/
+
+# Respaldos locales de la app (se exportan desde la misma herramienta)
+*.backup.json
